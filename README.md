@@ -1,64 +1,80 @@
-# online-chat-privacy-checklist
+
 # Online Chat Privacy Checklist
 
-A practical reference for people who participate in random video, voice, or text conversations.
+A practical checklist for adults who use online video, voice and text chat to communicate with new people.
 
-This checklist focuses on general privacy habits when communicating with unfamiliar people online.
+This resource is maintained by the Omezly team to encourage privacy awareness, responsible communication and informed decisions.
 
 ## Before Starting a Conversation
 
-- Check whether your camera reveals personal documents, photographs, or identifying details.
-- Verify which microphone and camera your browser will use.
-- Avoid displaying financial information or sensitive notifications.
-- Review a platform's privacy policy and community guidelines.
-- Decide which personal details you are comfortable sharing.
+- [ ] Check your camera background for personal or identifying information.
+- [ ] Verify which camera and microphone your browser will use.
+- [ ] Close unnecessary applications and sensitive documents.
+- [ ] Review the platform's privacy policy and community guidelines.
+- [ ] Decide which personal information you are comfortable sharing.
 
-## During Video Conversations
+## Video Chat Privacy
 
-Video can reveal more than people realize.
+- [ ] Keep identification documents and personal photographs out of view.
+- [ ] Avoid revealing your home address or workplace.
+- [ ] Check mirrors and reflective surfaces in your background.
+- [ ] Remember that other participants may record or capture a conversation.
+- [ ] End the conversation if you feel uncomfortable.
 
-Background objects, visible addresses, identification cards, and open browser tabs may expose information unintentionally.
+## Voice Chat Privacy
 
-Choose a suitable background and remember that another participant may be able to record or capture your screen.
+- [ ] Be aware of background conversations and environmental sounds.
+- [ ] Use microphone mute controls when necessary.
+- [ ] Avoid discussing confidential information.
+- [ ] Check microphone permissions before and after a conversation.
 
-## During Voice Conversations
+## Text Chat Privacy
 
-Voice chat allows participants to communicate without appearing on camera.
+- [ ] Never share passwords or verification codes.
+- [ ] Avoid opening suspicious links and unexpected downloads.
+- [ ] Keep financial information and private documents confidential.
+- [ ] Do not share your exact location with unfamiliar people.
+- [ ] Be cautious when someone requests money or personal information.
 
-However, background conversations and environmental sounds may still disclose information.
+## Personal Boundaries
 
-Use a microphone mute control when appropriate and avoid discussing sensitive details in public spaces.
+- Respect other people's communication preferences.
+- Never pressure someone to enable their camera or microphone.
+- Leave conversations that become uncomfortable.
+- Use reporting or blocking options where available.
+- Remember that a friendly conversation does not establish someone's trustworthiness.
 
-## During Text Conversations
+## After Ending a Conversation
 
-Be cautious with unexpected links, suspicious downloads, and requests for passwords or financial details.
+- [ ] Check that your camera and microphone are no longer active.
+- [ ] Review browser permissions if necessary.
+- [ ] Report inappropriate behaviour through the platform's available tools.
+- [ ] Review any personal information you may have shared.
 
-Do not assume that a stranger is trustworthy simply because the conversation feels friendly.
+## Evaluating an Online Chat Platform
 
-## Conversation Boundaries
+Consider the following questions before using a communication service:
 
-You can end an interaction whenever you feel uncomfortable.
+| Area | What to check |
+| --- | --- |
+| Device permissions | Are camera and microphone requests clearly explained? |
+| Conversation controls | Can users leave an interaction easily? |
+| Reporting | Are reporting options accessible? |
+| Privacy | Is the privacy policy understandable? |
+| Communication | Are the available chat formats clearly explained? |
+| Registration | Are account requirements transparent? |
 
-Respect the other participant's communication preferences and avoid pressuring people to share information.
+## About This Resource
 
-## Evaluation Checklist for Chat Platforms
+This checklist is maintained by the team behind [Omezly](https://omezly.com/), a browser-based communication platform offering one-to-one video, voice and text chat for adults.
 
-When evaluating an online chat service, consider:
+The checklist provides general educational information. It is not a security certification, and following these recommendations does not eliminate every online privacy risk.
 
-- Are the available communication formats explained clearly?
-- Is it easy to leave a conversation?
-- Are privacy expectations understandable?
-- Can participants find reporting or help information?
-- Are account requirements clearly communicated?
+## Additional Resources
 
-## Related Communication Project
+- [Electronic Frontier Foundation - Surveillance Self-Defense](https://ssd.eff.org/)
+- [FTC - How to Avoid a Scam](https://consumer.ftc.gov/articles/how-avoid-scam)
 
-For an example of a project centered on social discovery through video, voice, and text, visit this [online communication project](https://www.omezly.com/) from Omezly.
+## Feedback
 
-This checklist is an independent educational resource and does not certify the security or features of any individual platform.
-
-## Conclusion
-
-Meeting unfamiliar people online can be interesting and enjoyable, but privacy awareness remains essential.
-
-Simple precautions, clear personal boundaries, and respectful communication contribute to better online experiences.
+Suggestions and corrections that improve the accuracy and usefulness of this checklist are welcome through GitHub Issues.
